@@ -1,0 +1,8 @@
+2026-12-04 08:00:01 [INFO] [ServiceMonitorWorker] Health check cycle started for 12 endpoints
+2026-12-04 08:01:15 [ERROR] [AuthApi] (ERR_401) Token validation failed: expired signature
+2026-12-04 08:02:44 [WARN] [DatabasePool] (DB_SLOW) Query execution exceeded 500ms threshold
+2026-12-04 08:03:10 [ERROR] [AuthApi] (ERR_401) Token validation failed: malformed bearer header
+2026-12-04 08:05:00 [CRITICAL] [ServiceMonitorWorker] (NET_504) Upstream gateway timeout on /api/v1/status
+2026-12-04 08:06:12 [INFO] [AuthApi] User role claims verified for Admin session
+CORRUPT_LINE_WITHOUT_TIMESTAMP_OR_LEVEL
+2026-12-04 08:07:30 [ERROR] [ServiceMonitorWorker] (NET_504) Upstream gateway timeout on /api/v1/status
